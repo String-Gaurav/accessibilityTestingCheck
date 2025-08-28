@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+.env*
+target/
+.gradle/
+**/build/
+logs/
+coverage/
+.allure/

@@ -1,0 +1,120 @@
+{
+	"url": "https://dequeuniversity.com/demo/mars/",
+	"timestamp": "2025-01-25T14:30:00.000Z",
+	"passes": [
+		{
+			"id": "color-contrast",
+			"description": "Elements meet minimum color contrast ratio requirements",
+			"help": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/color-contrast",
+			"tags": ["wcag2aa", "wcag143"],
+			"nodes": [
+				{
+					"html": "<h1>Mars Robot</h1>",
+					"target": ["h1"],
+					"failureSummary": "",
+					"impact": null,
+					"any": [],
+					"all": [],
+					"none": []
+				}
+			]
+		},
+		{
+			"id": "document-title",
+			"description": "Document has a title element",
+			"help": "Ensures the HTML document has a title element",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/document-title",
+			"tags": ["wcag2a", "wcag242"],
+			"nodes": [
+				{
+					"html": "<title>Mars Robot</title>",
+					"target": ["title"],
+					"failureSummary": "",
+					"impact": null,
+					"any": [],
+					"all": [],
+					"none": []
+				}
+			]
+		}
+	],
+	"violations": [
+		{
+			"id": "image-alt",
+			"description": "Images must have alternate text",
+			"help": "Images must have alternate text that describes the image content and function",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/image-alt",
+			"tags": ["wcag2a", "wcag111", "section508", "section508.22.a"],
+			"impact": "critical",
+			"nodes": [
+				{
+					"html": "<img src=\"mars-robot.jpg\" class=\"hero-image\">",
+					"target": ["img"],
+					"failureSummary": "Images must have alternate text",
+					"impact": "critical",
+					"any": [],
+					"all": [],
+					"none": []
+				}
+			]
+		},
+		{
+			"id": "button-name",
+			"description": "Buttons must have discernible text",
+			"help": "Buttons must have accessible text that clearly describes their purpose",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/button-name",
+			"tags": ["wcag2a", "wcag412", "section508", "section508.22.a"],
+			"impact": "critical",
+			"nodes": [
+				{
+					"html": "<button class=\"submit-btn\"><i class=\"icon\"></i></button>",
+					"target": ["button"],
+					"failureSummary": "Buttons must have discernible text",
+					"impact": "critical",
+					"any": [],
+					"all": [],
+					"none": []
+				}
+			]
+		}
+	],
+	"incomplete": [
+		{
+			"id": "color-contrast-enhanced",
+			"description": "Elements must meet enhanced color contrast ratio requirements",
+			"help": "Ensures the contrast between foreground and background colors meets WCAG 2 AAA contrast ratio thresholds",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/color-contrast-enhanced",
+			"tags": ["wcag2aaa", "wcag146"],
+			"nodes": [
+				{
+					"html": "<span class=\"subtle-text\">Secondary information</span>",
+					"target": ["span"],
+					"failureSummary": "",
+					"impact": null,
+					"any": [],
+					"all": [],
+					"none": []
+				}
+			]
+		}
+	],
+	"inapplicable": [
+		{
+			"id": "video-caption",
+			"description": "Videos must have captions",
+			"help": "Ensures video elements have captions",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/video-caption",
+			"tags": ["wcag2a", "wcag122", "section508", "section508.22.b"],
+			"nodes": []
+		},
+		{
+			"id": "audio-caption",
+			"description": "Audio elements must have captions",
+			"help": "Ensures audio elements have captions",
+			"helpUrl": "https://dequeuniversity.com/rules/axe/4.7/audio-caption",
+			"tags": ["wcag2a", "wcag121", "section508", "section508.22.b"],
+			"nodes": []
+		}
+	]
+}
